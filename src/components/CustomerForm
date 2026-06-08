@@ -1,0 +1,23 @@
+export default function CustomerForm({ isSubmitting }) {
+  return (
+    <div className="customer-section">
+      <h2>Customer & Billing Information</h2>
+      
+      <div className="input-group">
+        <input type="text" name="customerName" required placeholder="Full Name" />
+        <textarea name="address" required placeholder="Complete Billing Address" rows={3} />
+      </div>
+
+      {/* Clicking this overrides the intent value and sends everything to the reserve API */}
+      <button 
+        type="submit" 
+        name="intent" 
+        value="confirm_reservation" 
+        className="confirm-button"
+        disabled={isSubmitting}
+      >
+        {isSubmitting ? "Processing Booking..." : "CONFIRM RESERVATION"}
+      </button>
+    </div>
+  );
+}
