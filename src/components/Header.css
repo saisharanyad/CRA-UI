@@ -1,0 +1,30 @@
+/* Container alignment */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #ffffff; /* Change to your preferred background */
+}
+
+/* Navigation list alignment */
+.main-header nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 1.5rem; /* Controls the spacing between the right-side links */
+}
+
+/* Optional: Prevents shrinking and forces a single horizontal line on small screens */
+.main-header nav ul li {
+    white-space: nowrap;
+}
+
+/* Optional: Adds a horizontal scrollbar only if the screen gets too small for the links */
+@media (max-width: 600px) {
+    .main-header nav {
+        overflow-x: auto;
+        padding-left: 1rem;
+    }
+}

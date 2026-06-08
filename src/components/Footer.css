@@ -1,0 +1,8 @@
+/* 5. Footer Styling */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #f8f9fa; /* Light grey background */
+    border-top: 1px solid #e9ecef;
+    width: 100%;
+}

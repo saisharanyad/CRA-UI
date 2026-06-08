@@ -1,0 +1,25 @@
+/* 1. Reset body to ensure full height works */
+html, body, #root {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+/* 2. Core Layout: Forces footer to the bottom */
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Takes up at least 100% of the screen height */
+}
+
+/* 3. Pushes footer down by expanding to fill available space */
+.main-content {
+    flex: 1; 
+    display: flex;
+    justify-content: center; /* Horizontally centers the welcome container */
+    align-items: flex-start;     /* Vertically centers the welcome container */
+    padding: 2rem;
+}
+
+
+

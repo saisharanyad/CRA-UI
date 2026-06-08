@@ -1,0 +1,15 @@
+/* 4. Welcome Text Styling */
+.welcome-container {
+    text-align: center; /* Centers the actual text lines */
+}
+
+.welcome-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.welcome-container p {
+    font-size: 1.2rem;
+    color: #666;
+}
